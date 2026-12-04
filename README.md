@@ -60,7 +60,6 @@ Add a new row to the signature table in `identify.py`:
 (b"signature bytes", offset, "Description"),
 ```
 
-The Wikipedia page "List of file signatures" is a good place to find more.
 
 ## Limitations
 
