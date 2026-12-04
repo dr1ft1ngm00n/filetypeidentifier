@@ -1,0 +1,2 @@
+These are my test notes.
+This is plain text, no magic number here.
